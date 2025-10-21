@@ -7,3 +7,4 @@ monkeyArt = '''
     ▄▄█▀▄▄█─▀████▀██▀
 '''
 print(monkeyArt)
+print("^this is a monkey^")
